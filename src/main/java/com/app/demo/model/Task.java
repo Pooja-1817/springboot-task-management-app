@@ -15,5 +15,5 @@ public class Task {
     private String title;
     private boolean completed;
     private String category;
-
+    private String priority;
 }
